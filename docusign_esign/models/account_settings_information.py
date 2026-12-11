@@ -93,6 +93,7 @@ class AccountSettingsInformation(object):
         'allow_connect_send_finish_later': 'str',
         'allow_connect_send_finish_later_metadata': 'SettingsMetadata',
         'allow_connect_unified_payload_ui': 'str',
+        'allow_connect_workspace_document_ui': 'str',
         'allow_connect_workspace_upload_request_ui': 'str',
         'allow_consumer_disclosure_override': 'str',
         'allow_consumer_disclosure_override_metadata': 'SettingsMetadata',
@@ -150,6 +151,8 @@ class AccountSettingsInformation(object):
         'allow_idv_level2_metadata': 'SettingsMetadata',
         'allow_idv_level3': 'str',
         'allow_idv_level3_metadata': 'SettingsMetadata',
+        'allow_idv_passive_risk_assessment': 'str',
+        'allow_idv_passive_risk_assessment_metadata': 'SettingsMetadata',
         'allow_idv_platform': 'str',
         'allow_idv_platform_metadata': 'SettingsMetadata',
         'allow_idv_risk_assessment': 'str',
@@ -572,6 +575,8 @@ class AccountSettingsInformation(object):
         'enable_reviewer_events_setting_metadata': 'SettingsMetadata',
         'enable_sap_ariba_extension': 'str',
         'enable_sap_ariba_extension_meta_data': 'SettingsMetadata',
+        'enable_sap_sales_cloud_app': 'str',
+        'enable_sap_sales_cloud_app_metadata': 'SettingsMetadata',
         'enable_scheduled_release': 'str',
         'enable_scheduled_release_metadata': 'SettingsMetadata',
         'enable_search_service_azure_uri': 'str',
@@ -620,6 +625,8 @@ class AccountSettingsInformation(object):
         'enable_social_id_login_metadata': 'SettingsMetadata',
         'enable_strike_through': 'str',
         'enable_strike_through_metadata': 'SettingsMetadata',
+        'enable_success_factors_app': 'str',
+        'enable_success_factors_app_metadata': 'SettingsMetadata',
         'enable_tickets': 'str',
         'enable_tickets_meta_data': 'SettingsMetadata',
         'enable_transaction_point': 'str',
@@ -638,6 +645,8 @@ class AccountSettingsInformation(object):
         'enable_workday_financials_extension_meta_data': 'SettingsMetadata',
         'enable_workday_hr_app': 'str',
         'enable_workday_hr_app_metadata': 'SettingsMetadata',
+        'enable_worksheets': 'str',
+        'enable_worksheets_metadata': 'SettingsMetadata',
         'enforce_template_name_uniqueness': 'str',
         'enforce_template_name_uniqueness_metadata': 'SettingsMetadata',
         'enforce_tls_emails': 'str',
@@ -969,6 +978,7 @@ class AccountSettingsInformation(object):
         'allow_connect_send_finish_later': 'allowConnectSendFinishLater',
         'allow_connect_send_finish_later_metadata': 'allowConnectSendFinishLaterMetadata',
         'allow_connect_unified_payload_ui': 'allowConnectUnifiedPayloadUI',
+        'allow_connect_workspace_document_ui': 'allowConnectWorkspaceDocumentUI',
         'allow_connect_workspace_upload_request_ui': 'allowConnectWorkspaceUploadRequestUI',
         'allow_consumer_disclosure_override': 'allowConsumerDisclosureOverride',
         'allow_consumer_disclosure_override_metadata': 'allowConsumerDisclosureOverrideMetadata',
@@ -1026,6 +1036,8 @@ class AccountSettingsInformation(object):
         'allow_idv_level2_metadata': 'allowIDVLevel2Metadata',
         'allow_idv_level3': 'allowIDVLevel3',
         'allow_idv_level3_metadata': 'allowIDVLevel3Metadata',
+        'allow_idv_passive_risk_assessment': 'allowIdvPassiveRiskAssessment',
+        'allow_idv_passive_risk_assessment_metadata': 'allowIdvPassiveRiskAssessmentMetadata',
         'allow_idv_platform': 'allowIDVPlatform',
         'allow_idv_platform_metadata': 'allowIDVPlatformMetadata',
         'allow_idv_risk_assessment': 'allowIdvRiskAssessment',
@@ -1448,6 +1460,8 @@ class AccountSettingsInformation(object):
         'enable_reviewer_events_setting_metadata': 'enableReviewerEventsSettingMetadata',
         'enable_sap_ariba_extension': 'enableSAPAribaExtension',
         'enable_sap_ariba_extension_meta_data': 'enableSAPAribaExtensionMetaData',
+        'enable_sap_sales_cloud_app': 'enableSAPSalesCloudApp',
+        'enable_sap_sales_cloud_app_metadata': 'enableSAPSalesCloudAppMetadata',
         'enable_scheduled_release': 'enableScheduledRelease',
         'enable_scheduled_release_metadata': 'enableScheduledReleaseMetadata',
         'enable_search_service_azure_uri': 'enableSearchServiceAzureUri',
@@ -1496,6 +1510,8 @@ class AccountSettingsInformation(object):
         'enable_social_id_login_metadata': 'enableSocialIdLoginMetadata',
         'enable_strike_through': 'enableStrikeThrough',
         'enable_strike_through_metadata': 'enableStrikeThroughMetadata',
+        'enable_success_factors_app': 'enableSuccessFactorsApp',
+        'enable_success_factors_app_metadata': 'enableSuccessFactorsAppMetadata',
         'enable_tickets': 'enableTickets',
         'enable_tickets_meta_data': 'enableTicketsMetaData',
         'enable_transaction_point': 'enableTransactionPoint',
@@ -1514,6 +1530,8 @@ class AccountSettingsInformation(object):
         'enable_workday_financials_extension_meta_data': 'enableWorkdayFinancialsExtensionMetaData',
         'enable_workday_hr_app': 'enableWorkdayHRApp',
         'enable_workday_hr_app_metadata': 'enableWorkdayHRAppMetadata',
+        'enable_worksheets': 'enableWorksheets',
+        'enable_worksheets_metadata': 'enableWorksheetsMetadata',
         'enforce_template_name_uniqueness': 'enforceTemplateNameUniqueness',
         'enforce_template_name_uniqueness_metadata': 'enforceTemplateNameUniquenessMetadata',
         'enforce_tls_emails': 'enforceTlsEmails',
@@ -1850,6 +1868,7 @@ class AccountSettingsInformation(object):
         self._allow_connect_send_finish_later = None
         self._allow_connect_send_finish_later_metadata = None
         self._allow_connect_unified_payload_ui = None
+        self._allow_connect_workspace_document_ui = None
         self._allow_connect_workspace_upload_request_ui = None
         self._allow_consumer_disclosure_override = None
         self._allow_consumer_disclosure_override_metadata = None
@@ -1907,6 +1926,8 @@ class AccountSettingsInformation(object):
         self._allow_idv_level2_metadata = None
         self._allow_idv_level3 = None
         self._allow_idv_level3_metadata = None
+        self._allow_idv_passive_risk_assessment = None
+        self._allow_idv_passive_risk_assessment_metadata = None
         self._allow_idv_platform = None
         self._allow_idv_platform_metadata = None
         self._allow_idv_risk_assessment = None
@@ -2329,6 +2350,8 @@ class AccountSettingsInformation(object):
         self._enable_reviewer_events_setting_metadata = None
         self._enable_sap_ariba_extension = None
         self._enable_sap_ariba_extension_meta_data = None
+        self._enable_sap_sales_cloud_app = None
+        self._enable_sap_sales_cloud_app_metadata = None
         self._enable_scheduled_release = None
         self._enable_scheduled_release_metadata = None
         self._enable_search_service_azure_uri = None
@@ -2377,6 +2400,8 @@ class AccountSettingsInformation(object):
         self._enable_social_id_login_metadata = None
         self._enable_strike_through = None
         self._enable_strike_through_metadata = None
+        self._enable_success_factors_app = None
+        self._enable_success_factors_app_metadata = None
         self._enable_tickets = None
         self._enable_tickets_meta_data = None
         self._enable_transaction_point = None
@@ -2395,6 +2420,8 @@ class AccountSettingsInformation(object):
         self._enable_workday_financials_extension_meta_data = None
         self._enable_workday_hr_app = None
         self._enable_workday_hr_app_metadata = None
+        self._enable_worksheets = None
+        self._enable_worksheets_metadata = None
         self._enforce_template_name_uniqueness = None
         self._enforce_template_name_uniqueness_metadata = None
         self._enforce_tls_emails = None
@@ -2725,6 +2752,7 @@ class AccountSettingsInformation(object):
         setattr(self, "_{}".format('allow_connect_send_finish_later'), kwargs.get('allow_connect_send_finish_later', None))
         setattr(self, "_{}".format('allow_connect_send_finish_later_metadata'), kwargs.get('allow_connect_send_finish_later_metadata', None))
         setattr(self, "_{}".format('allow_connect_unified_payload_ui'), kwargs.get('allow_connect_unified_payload_ui', None))
+        setattr(self, "_{}".format('allow_connect_workspace_document_ui'), kwargs.get('allow_connect_workspace_document_ui', None))
         setattr(self, "_{}".format('allow_connect_workspace_upload_request_ui'), kwargs.get('allow_connect_workspace_upload_request_ui', None))
         setattr(self, "_{}".format('allow_consumer_disclosure_override'), kwargs.get('allow_consumer_disclosure_override', None))
         setattr(self, "_{}".format('allow_consumer_disclosure_override_metadata'), kwargs.get('allow_consumer_disclosure_override_metadata', None))
@@ -2782,6 +2810,8 @@ class AccountSettingsInformation(object):
         setattr(self, "_{}".format('allow_idv_level2_metadata'), kwargs.get('allow_idv_level2_metadata', None))
         setattr(self, "_{}".format('allow_idv_level3'), kwargs.get('allow_idv_level3', None))
         setattr(self, "_{}".format('allow_idv_level3_metadata'), kwargs.get('allow_idv_level3_metadata', None))
+        setattr(self, "_{}".format('allow_idv_passive_risk_assessment'), kwargs.get('allow_idv_passive_risk_assessment', None))
+        setattr(self, "_{}".format('allow_idv_passive_risk_assessment_metadata'), kwargs.get('allow_idv_passive_risk_assessment_metadata', None))
         setattr(self, "_{}".format('allow_idv_platform'), kwargs.get('allow_idv_platform', None))
         setattr(self, "_{}".format('allow_idv_platform_metadata'), kwargs.get('allow_idv_platform_metadata', None))
         setattr(self, "_{}".format('allow_idv_risk_assessment'), kwargs.get('allow_idv_risk_assessment', None))
@@ -3204,6 +3234,8 @@ class AccountSettingsInformation(object):
         setattr(self, "_{}".format('enable_reviewer_events_setting_metadata'), kwargs.get('enable_reviewer_events_setting_metadata', None))
         setattr(self, "_{}".format('enable_sap_ariba_extension'), kwargs.get('enable_sap_ariba_extension', None))
         setattr(self, "_{}".format('enable_sap_ariba_extension_meta_data'), kwargs.get('enable_sap_ariba_extension_meta_data', None))
+        setattr(self, "_{}".format('enable_sap_sales_cloud_app'), kwargs.get('enable_sap_sales_cloud_app', None))
+        setattr(self, "_{}".format('enable_sap_sales_cloud_app_metadata'), kwargs.get('enable_sap_sales_cloud_app_metadata', None))
         setattr(self, "_{}".format('enable_scheduled_release'), kwargs.get('enable_scheduled_release', None))
         setattr(self, "_{}".format('enable_scheduled_release_metadata'), kwargs.get('enable_scheduled_release_metadata', None))
         setattr(self, "_{}".format('enable_search_service_azure_uri'), kwargs.get('enable_search_service_azure_uri', None))
@@ -3252,6 +3284,8 @@ class AccountSettingsInformation(object):
         setattr(self, "_{}".format('enable_social_id_login_metadata'), kwargs.get('enable_social_id_login_metadata', None))
         setattr(self, "_{}".format('enable_strike_through'), kwargs.get('enable_strike_through', None))
         setattr(self, "_{}".format('enable_strike_through_metadata'), kwargs.get('enable_strike_through_metadata', None))
+        setattr(self, "_{}".format('enable_success_factors_app'), kwargs.get('enable_success_factors_app', None))
+        setattr(self, "_{}".format('enable_success_factors_app_metadata'), kwargs.get('enable_success_factors_app_metadata', None))
         setattr(self, "_{}".format('enable_tickets'), kwargs.get('enable_tickets', None))
         setattr(self, "_{}".format('enable_tickets_meta_data'), kwargs.get('enable_tickets_meta_data', None))
         setattr(self, "_{}".format('enable_transaction_point'), kwargs.get('enable_transaction_point', None))
@@ -3270,6 +3304,8 @@ class AccountSettingsInformation(object):
         setattr(self, "_{}".format('enable_workday_financials_extension_meta_data'), kwargs.get('enable_workday_financials_extension_meta_data', None))
         setattr(self, "_{}".format('enable_workday_hr_app'), kwargs.get('enable_workday_hr_app', None))
         setattr(self, "_{}".format('enable_workday_hr_app_metadata'), kwargs.get('enable_workday_hr_app_metadata', None))
+        setattr(self, "_{}".format('enable_worksheets'), kwargs.get('enable_worksheets', None))
+        setattr(self, "_{}".format('enable_worksheets_metadata'), kwargs.get('enable_worksheets_metadata', None))
         setattr(self, "_{}".format('enforce_template_name_uniqueness'), kwargs.get('enforce_template_name_uniqueness', None))
         setattr(self, "_{}".format('enforce_template_name_uniqueness_metadata'), kwargs.get('enforce_template_name_uniqueness_metadata', None))
         setattr(self, "_{}".format('enforce_tls_emails'), kwargs.get('enforce_tls_emails', None))
@@ -4920,6 +4956,29 @@ class AccountSettingsInformation(object):
         self._allow_connect_unified_payload_ui = allow_connect_unified_payload_ui
 
     @property
+    def allow_connect_workspace_document_ui(self):
+        """Gets the allow_connect_workspace_document_ui of this AccountSettingsInformation.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The allow_connect_workspace_document_ui of this AccountSettingsInformation.  # noqa: E501
+        :rtype: str
+        """
+        return self._allow_connect_workspace_document_ui
+
+    @allow_connect_workspace_document_ui.setter
+    def allow_connect_workspace_document_ui(self, allow_connect_workspace_document_ui):
+        """Sets the allow_connect_workspace_document_ui of this AccountSettingsInformation.
+
+          # noqa: E501
+
+        :param allow_connect_workspace_document_ui: The allow_connect_workspace_document_ui of this AccountSettingsInformation.  # noqa: E501
+        :type: str
+        """
+
+        self._allow_connect_workspace_document_ui = allow_connect_workspace_document_ui
+
+    @property
     def allow_connect_workspace_upload_request_ui(self):
         """Gets the allow_connect_workspace_upload_request_ui of this AccountSettingsInformation.  # noqa: E501
 
@@ -6229,6 +6288,52 @@ class AccountSettingsInformation(object):
         """
 
         self._allow_idv_level3_metadata = allow_idv_level3_metadata
+
+    @property
+    def allow_idv_passive_risk_assessment(self):
+        """Gets the allow_idv_passive_risk_assessment of this AccountSettingsInformation.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The allow_idv_passive_risk_assessment of this AccountSettingsInformation.  # noqa: E501
+        :rtype: str
+        """
+        return self._allow_idv_passive_risk_assessment
+
+    @allow_idv_passive_risk_assessment.setter
+    def allow_idv_passive_risk_assessment(self, allow_idv_passive_risk_assessment):
+        """Sets the allow_idv_passive_risk_assessment of this AccountSettingsInformation.
+
+          # noqa: E501
+
+        :param allow_idv_passive_risk_assessment: The allow_idv_passive_risk_assessment of this AccountSettingsInformation.  # noqa: E501
+        :type: str
+        """
+
+        self._allow_idv_passive_risk_assessment = allow_idv_passive_risk_assessment
+
+    @property
+    def allow_idv_passive_risk_assessment_metadata(self):
+        """Gets the allow_idv_passive_risk_assessment_metadata of this AccountSettingsInformation.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The allow_idv_passive_risk_assessment_metadata of this AccountSettingsInformation.  # noqa: E501
+        :rtype: SettingsMetadata
+        """
+        return self._allow_idv_passive_risk_assessment_metadata
+
+    @allow_idv_passive_risk_assessment_metadata.setter
+    def allow_idv_passive_risk_assessment_metadata(self, allow_idv_passive_risk_assessment_metadata):
+        """Sets the allow_idv_passive_risk_assessment_metadata of this AccountSettingsInformation.
+
+          # noqa: E501
+
+        :param allow_idv_passive_risk_assessment_metadata: The allow_idv_passive_risk_assessment_metadata of this AccountSettingsInformation.  # noqa: E501
+        :type: SettingsMetadata
+        """
+
+        self._allow_idv_passive_risk_assessment_metadata = allow_idv_passive_risk_assessment_metadata
 
     @property
     def allow_idv_platform(self):
@@ -15937,6 +16042,52 @@ class AccountSettingsInformation(object):
         self._enable_sap_ariba_extension_meta_data = enable_sap_ariba_extension_meta_data
 
     @property
+    def enable_sap_sales_cloud_app(self):
+        """Gets the enable_sap_sales_cloud_app of this AccountSettingsInformation.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The enable_sap_sales_cloud_app of this AccountSettingsInformation.  # noqa: E501
+        :rtype: str
+        """
+        return self._enable_sap_sales_cloud_app
+
+    @enable_sap_sales_cloud_app.setter
+    def enable_sap_sales_cloud_app(self, enable_sap_sales_cloud_app):
+        """Sets the enable_sap_sales_cloud_app of this AccountSettingsInformation.
+
+          # noqa: E501
+
+        :param enable_sap_sales_cloud_app: The enable_sap_sales_cloud_app of this AccountSettingsInformation.  # noqa: E501
+        :type: str
+        """
+
+        self._enable_sap_sales_cloud_app = enable_sap_sales_cloud_app
+
+    @property
+    def enable_sap_sales_cloud_app_metadata(self):
+        """Gets the enable_sap_sales_cloud_app_metadata of this AccountSettingsInformation.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The enable_sap_sales_cloud_app_metadata of this AccountSettingsInformation.  # noqa: E501
+        :rtype: SettingsMetadata
+        """
+        return self._enable_sap_sales_cloud_app_metadata
+
+    @enable_sap_sales_cloud_app_metadata.setter
+    def enable_sap_sales_cloud_app_metadata(self, enable_sap_sales_cloud_app_metadata):
+        """Sets the enable_sap_sales_cloud_app_metadata of this AccountSettingsInformation.
+
+          # noqa: E501
+
+        :param enable_sap_sales_cloud_app_metadata: The enable_sap_sales_cloud_app_metadata of this AccountSettingsInformation.  # noqa: E501
+        :type: SettingsMetadata
+        """
+
+        self._enable_sap_sales_cloud_app_metadata = enable_sap_sales_cloud_app_metadata
+
+    @property
     def enable_scheduled_release(self):
         """Gets the enable_scheduled_release of this AccountSettingsInformation.  # noqa: E501
 
@@ -17041,6 +17192,52 @@ class AccountSettingsInformation(object):
         self._enable_strike_through_metadata = enable_strike_through_metadata
 
     @property
+    def enable_success_factors_app(self):
+        """Gets the enable_success_factors_app of this AccountSettingsInformation.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The enable_success_factors_app of this AccountSettingsInformation.  # noqa: E501
+        :rtype: str
+        """
+        return self._enable_success_factors_app
+
+    @enable_success_factors_app.setter
+    def enable_success_factors_app(self, enable_success_factors_app):
+        """Sets the enable_success_factors_app of this AccountSettingsInformation.
+
+          # noqa: E501
+
+        :param enable_success_factors_app: The enable_success_factors_app of this AccountSettingsInformation.  # noqa: E501
+        :type: str
+        """
+
+        self._enable_success_factors_app = enable_success_factors_app
+
+    @property
+    def enable_success_factors_app_metadata(self):
+        """Gets the enable_success_factors_app_metadata of this AccountSettingsInformation.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The enable_success_factors_app_metadata of this AccountSettingsInformation.  # noqa: E501
+        :rtype: SettingsMetadata
+        """
+        return self._enable_success_factors_app_metadata
+
+    @enable_success_factors_app_metadata.setter
+    def enable_success_factors_app_metadata(self, enable_success_factors_app_metadata):
+        """Sets the enable_success_factors_app_metadata of this AccountSettingsInformation.
+
+          # noqa: E501
+
+        :param enable_success_factors_app_metadata: The enable_success_factors_app_metadata of this AccountSettingsInformation.  # noqa: E501
+        :type: SettingsMetadata
+        """
+
+        self._enable_success_factors_app_metadata = enable_success_factors_app_metadata
+
+    @property
     def enable_tickets(self):
         """Gets the enable_tickets of this AccountSettingsInformation.  # noqa: E501
 
@@ -17453,6 +17650,52 @@ class AccountSettingsInformation(object):
         """
 
         self._enable_workday_hr_app_metadata = enable_workday_hr_app_metadata
+
+    @property
+    def enable_worksheets(self):
+        """Gets the enable_worksheets of this AccountSettingsInformation.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The enable_worksheets of this AccountSettingsInformation.  # noqa: E501
+        :rtype: str
+        """
+        return self._enable_worksheets
+
+    @enable_worksheets.setter
+    def enable_worksheets(self, enable_worksheets):
+        """Sets the enable_worksheets of this AccountSettingsInformation.
+
+          # noqa: E501
+
+        :param enable_worksheets: The enable_worksheets of this AccountSettingsInformation.  # noqa: E501
+        :type: str
+        """
+
+        self._enable_worksheets = enable_worksheets
+
+    @property
+    def enable_worksheets_metadata(self):
+        """Gets the enable_worksheets_metadata of this AccountSettingsInformation.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The enable_worksheets_metadata of this AccountSettingsInformation.  # noqa: E501
+        :rtype: SettingsMetadata
+        """
+        return self._enable_worksheets_metadata
+
+    @enable_worksheets_metadata.setter
+    def enable_worksheets_metadata(self, enable_worksheets_metadata):
+        """Sets the enable_worksheets_metadata of this AccountSettingsInformation.
+
+          # noqa: E501
+
+        :param enable_worksheets_metadata: The enable_worksheets_metadata of this AccountSettingsInformation.  # noqa: E501
+        :type: SettingsMetadata
+        """
+
+        self._enable_worksheets_metadata = enable_worksheets_metadata
 
     @property
     def enforce_template_name_uniqueness(self):

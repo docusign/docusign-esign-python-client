@@ -35,6 +35,7 @@ class ExtendPaymentLineItem(object):
     swagger_types = {
         'amount_reference': 'str',
         'description': 'str',
+        'mode': 'str',
         'name': 'str',
         'price_id': 'str',
         'product_id': 'str',
@@ -46,6 +47,7 @@ class ExtendPaymentLineItem(object):
     attribute_map = {
         'amount_reference': 'amountReference',
         'description': 'description',
+        'mode': 'mode',
         'name': 'name',
         'price_id': 'priceId',
         'product_id': 'productId',
@@ -62,6 +64,7 @@ class ExtendPaymentLineItem(object):
 
         self._amount_reference = None
         self._description = None
+        self._mode = None
         self._name = None
         self._price_id = None
         self._product_id = None
@@ -72,6 +75,7 @@ class ExtendPaymentLineItem(object):
 
         setattr(self, "_{}".format('amount_reference'), kwargs.get('amount_reference', None))
         setattr(self, "_{}".format('description'), kwargs.get('description', None))
+        setattr(self, "_{}".format('mode'), kwargs.get('mode', None))
         setattr(self, "_{}".format('name'), kwargs.get('name', None))
         setattr(self, "_{}".format('price_id'), kwargs.get('price_id', None))
         setattr(self, "_{}".format('product_id'), kwargs.get('product_id', None))
@@ -124,6 +128,29 @@ class ExtendPaymentLineItem(object):
         """
 
         self._description = description
+
+    @property
+    def mode(self):
+        """Gets the mode of this ExtendPaymentLineItem.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The mode of this ExtendPaymentLineItem.  # noqa: E501
+        :rtype: str
+        """
+        return self._mode
+
+    @mode.setter
+    def mode(self, mode):
+        """Sets the mode of this ExtendPaymentLineItem.
+
+          # noqa: E501
+
+        :param mode: The mode of this ExtendPaymentLineItem.  # noqa: E501
+        :type: str
+        """
+
+        self._mode = mode
 
     @property
     def name(self):

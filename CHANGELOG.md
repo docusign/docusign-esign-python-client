@@ -3,6 +3,38 @@ All notable changes to this project will be documented in this file.
 
 See [DocuSign Support Center](https://support.docusign.com/en/releasenotes/) for Product Release Notes.
 
+## [v9.0.0] - eSignature API v2.1-26.4.00.02 - 2026-12-10
+### Breaking Changes
+- **Insights API**: Removed `InsightsApi` (and its exports from `docusign_esign` and `docusign_esign.apis`), including the recommendation endpoints (`/v2.1/accounts/{accountId}/recommendations/{type}` and `/v2.1/accounts/{accountId}/recommendations/{type}/{envelopeId}/intent`).
+- **Templates API**: Removed `get_completion_rate_for_template`, `get_completion_rate_for_template_with_http_info`, `get_completion_rate_for_template_owner`, and `get_completion_rate_for_template_owner_with_http_info`.
+- **Removed Models** (unexported from `docusign_esign` and `docusign_esign.models`): `RecommendationInfo`, `RecommendationsListRequest`, `RecommendationsListResponse`, `SenderCompletionInfo`, `TemplateCompletionInfo`, `TemplateCompletionRateResponse`, `UserCompletionRateResponse`.
+- **Removed / Replaced Model Properties**:
+  - `Envelope`, `EnvelopeDefinition`, `EnvelopeGenAndSend`, `EnvelopeTemplate`: Removed `envelope_classification` (replaced by `envelope_features`).
+  - `AccountManagementGranular`: Removed `view_only_account_admin_pages`.
+  - `UserAccountManagementGranularInformation`: Removed `can_view_only_account_admin_pages` and `can_view_only_account_admin_pages_metadata`.
+
+### Added
+- **Envelopes API**:
+  - Added `prefer_svg` query parameter to `get_document_page_image` and `get_pages` (and their `_with_http_info` variants).
+  - Added `matching_mode` query parameter to `list_templates` and `list_templates_for_document` (and their `_with_http_info` variants).
+- **Templates API**:
+  - Added `prefer_svg` query parameter to `get_document_page_image` and `get_pages` (and their `_with_http_info` variants).
+- **Model Properties**:
+  - `AccountManagementGranular`: Added `allow_reset_passwords`, `allow_reset_passwords_metadata`, `allow_view_all_admin_data`, and `allow_view_all_admin_data_metadata`.
+  - `AccountRoleSettings`: Added `can_view_trust_records` and `can_view_trust_records_metadata`.
+  - `AccountSettingsInformation`: Added `allow_connect_workspace_document_ui`, `allow_idv_passive_risk_assessment`, `allow_idv_passive_risk_assessment_metadata`, `enable_sap_sales_cloud_app`, `enable_sap_sales_cloud_app_metadata`, `enable_success_factors_app`, `enable_success_factors_app_metadata`, `enable_worksheets`, and `enable_worksheets_metadata`.
+  - `AccountUISettings`: Added `is_network_config_custodian` and `is_network_config_custodian_metadata`.
+  - `Envelope`, `EnvelopeDefinition`, `EnvelopeGenAndSend`, `EnvelopeTemplate`: Added `envelope_features` (`list[str]`).
+  - `ExtendPaymentConfiguration`: Added `billing_method` and `version`.
+  - `ExtendPaymentLineItem`: Added `mode`.
+  - `TemplateInformation`: Added `matching_mode`.
+  - `TemplateMatch`: Added `collapsed`, `selected`, `template_document_id`, `template_end_page`, and `template_start_page`.
+  - `UserAccountManagementGranularInformation`: Added `can_reset_passwords`, `can_reset_passwords_metadata`, `can_view_all_admin_data`, and `can_view_all_admin_data_metadata`.
+
+### Changed
+- Added support for version v2.1-26.4.00.02 of the DocuSign ESignature API.
+- Updated the SDK release version to 9.0.0.
+
 ## [v8.0.0] - eSignature API v2.1-26.3.01.02 - 2026-10-16
 ### Changed
 - Added support for version v2.1-26.3.01.02 of the DocuSign ESignature API.

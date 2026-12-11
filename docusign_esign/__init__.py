@@ -30,7 +30,6 @@ from .apis.email_archive_api import EmailArchiveApi
 from .apis.envelopes_api import EnvelopesApi
 from .apis.folders_api import FoldersApi
 from .apis.groups_api import GroupsApi
-from .apis.insights_api import InsightsApi
 from .apis.notary_api import NotaryApi
 from .apis.organizations_api import OrganizationsApi
 from .apis.power_forms_api import PowerFormsApi
@@ -476,9 +475,6 @@ from docusign_esign.models.recipient_update_response import RecipientUpdateRespo
 from docusign_esign.models.recipient_view_request import RecipientViewRequest
 from docusign_esign.models.recipients import Recipients
 from docusign_esign.models.recipients_update_summary import RecipientsUpdateSummary
-from docusign_esign.models.recommendation_info import RecommendationInfo
-from docusign_esign.models.recommendations_list_request import RecommendationsListRequest
-from docusign_esign.models.recommendations_list_response import RecommendationsListResponse
 from docusign_esign.models.referral_information import ReferralInformation
 from docusign_esign.models.reminders import Reminders
 from docusign_esign.models.resource_information import ResourceInformation
@@ -487,7 +483,6 @@ from docusign_esign.models.seal_identifier import SealIdentifier
 from docusign_esign.models.seal_sign import SealSign
 from docusign_esign.models.seat_discount import SeatDiscount
 from docusign_esign.models.sender_company import SenderCompany
-from docusign_esign.models.sender_completion_info import SenderCompletionInfo
 from docusign_esign.models.sender_email_notifications import SenderEmailNotifications
 from docusign_esign.models.sender_name import SenderName
 from docusign_esign.models.server_template import ServerTemplate
@@ -528,8 +523,6 @@ from docusign_esign.models.tab_metadata_list import TabMetadataList
 from docusign_esign.models.tabs import Tabs
 from docusign_esign.models.template_auto_match import TemplateAutoMatch
 from docusign_esign.models.template_auto_match_list import TemplateAutoMatchList
-from docusign_esign.models.template_completion_info import TemplateCompletionInfo
-from docusign_esign.models.template_completion_rate_response import TemplateCompletionRateResponse
 from docusign_esign.models.template_custom_fields import TemplateCustomFields
 from docusign_esign.models.template_document_visibility_list import TemplateDocumentVisibilityList
 from docusign_esign.models.template_documents_result import TemplateDocumentsResult
@@ -561,7 +554,6 @@ from docusign_esign.models.user_authorizations_delete_request import UserAuthori
 from docusign_esign.models.user_authorizations_delete_response import UserAuthorizationsDeleteResponse
 from docusign_esign.models.user_authorizations_request import UserAuthorizationsRequest
 from docusign_esign.models.user_authorizations_response import UserAuthorizationsResponse
-from docusign_esign.models.user_completion_rate_response import UserCompletionRateResponse
 from docusign_esign.models.user_info import UserInfo
 from docusign_esign.models.user_info_list import UserInfoList
 from docusign_esign.models.user_information import UserInformation

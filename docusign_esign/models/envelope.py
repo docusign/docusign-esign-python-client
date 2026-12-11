@@ -66,9 +66,9 @@ class Envelope(object):
         'enable_wet_sign': 'str',
         'enforce_signer_visibility': 'str',
         'envelope_attachments': 'list[Attachment]',
-        'envelope_classification': 'str',
         'envelope_custom_metadata': 'EnvelopeCustomMetadata',
         'envelope_documents': 'list[EnvelopeDocument]',
+        'envelope_features': 'list[str]',
         'envelope_id': 'str',
         'envelope_id_stamping': 'str',
         'envelope_location': 'str',
@@ -151,9 +151,9 @@ class Envelope(object):
         'enable_wet_sign': 'enableWetSign',
         'enforce_signer_visibility': 'enforceSignerVisibility',
         'envelope_attachments': 'envelopeAttachments',
-        'envelope_classification': 'envelopeClassification',
         'envelope_custom_metadata': 'envelopeCustomMetadata',
         'envelope_documents': 'envelopeDocuments',
+        'envelope_features': 'envelopeFeatures',
         'envelope_id': 'envelopeId',
         'envelope_id_stamping': 'envelopeIdStamping',
         'envelope_location': 'envelopeLocation',
@@ -241,9 +241,9 @@ class Envelope(object):
         self._enable_wet_sign = None
         self._enforce_signer_visibility = None
         self._envelope_attachments = None
-        self._envelope_classification = None
         self._envelope_custom_metadata = None
         self._envelope_documents = None
+        self._envelope_features = None
         self._envelope_id = None
         self._envelope_id_stamping = None
         self._envelope_location = None
@@ -325,9 +325,9 @@ class Envelope(object):
         setattr(self, "_{}".format('enable_wet_sign'), kwargs.get('enable_wet_sign', None))
         setattr(self, "_{}".format('enforce_signer_visibility'), kwargs.get('enforce_signer_visibility', None))
         setattr(self, "_{}".format('envelope_attachments'), kwargs.get('envelope_attachments', None))
-        setattr(self, "_{}".format('envelope_classification'), kwargs.get('envelope_classification', None))
         setattr(self, "_{}".format('envelope_custom_metadata'), kwargs.get('envelope_custom_metadata', None))
         setattr(self, "_{}".format('envelope_documents'), kwargs.get('envelope_documents', None))
+        setattr(self, "_{}".format('envelope_features'), kwargs.get('envelope_features', None))
         setattr(self, "_{}".format('envelope_id'), kwargs.get('envelope_id', None))
         setattr(self, "_{}".format('envelope_id_stamping'), kwargs.get('envelope_id_stamping', None))
         setattr(self, "_{}".format('envelope_location'), kwargs.get('envelope_location', None))
@@ -1135,29 +1135,6 @@ class Envelope(object):
         self._envelope_attachments = envelope_attachments
 
     @property
-    def envelope_classification(self):
-        """Gets the envelope_classification of this Envelope.  # noqa: E501
-
-          # noqa: E501
-
-        :return: The envelope_classification of this Envelope.  # noqa: E501
-        :rtype: str
-        """
-        return self._envelope_classification
-
-    @envelope_classification.setter
-    def envelope_classification(self, envelope_classification):
-        """Sets the envelope_classification of this Envelope.
-
-          # noqa: E501
-
-        :param envelope_classification: The envelope_classification of this Envelope.  # noqa: E501
-        :type: str
-        """
-
-        self._envelope_classification = envelope_classification
-
-    @property
     def envelope_custom_metadata(self):
         """Gets the envelope_custom_metadata of this Envelope.  # noqa: E501
 
@@ -1202,6 +1179,29 @@ class Envelope(object):
         """
 
         self._envelope_documents = envelope_documents
+
+    @property
+    def envelope_features(self):
+        """Gets the envelope_features of this Envelope.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The envelope_features of this Envelope.  # noqa: E501
+        :rtype: list[str]
+        """
+        return self._envelope_features
+
+    @envelope_features.setter
+    def envelope_features(self, envelope_features):
+        """Sets the envelope_features of this Envelope.
+
+          # noqa: E501
+
+        :param envelope_features: The envelope_features of this Envelope.  # noqa: E501
+        :type: list[str]
+        """
+
+        self._envelope_features = envelope_features
 
     @property
     def envelope_id(self):

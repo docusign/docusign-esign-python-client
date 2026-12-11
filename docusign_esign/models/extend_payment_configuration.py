@@ -34,6 +34,7 @@ class ExtendPaymentConfiguration(object):
     """
     swagger_types = {
         'app_id': 'str',
+        'billing_method': 'str',
         'connection_instance_id': 'str',
         'currency': 'str',
         'duration_end': 'str',
@@ -42,11 +43,13 @@ class ExtendPaymentConfiguration(object):
         'payment_due_days': 'str',
         'payment_methods': 'list[str]',
         'payment_mode': 'str',
-        'tab_role': 'str'
+        'tab_role': 'str',
+        'version': 'str'
     }
 
     attribute_map = {
         'app_id': 'appId',
+        'billing_method': 'billingMethod',
         'connection_instance_id': 'connectionInstanceId',
         'currency': 'currency',
         'duration_end': 'durationEnd',
@@ -55,7 +58,8 @@ class ExtendPaymentConfiguration(object):
         'payment_due_days': 'paymentDueDays',
         'payment_methods': 'paymentMethods',
         'payment_mode': 'paymentMode',
-        'tab_role': 'tabRole'
+        'tab_role': 'tabRole',
+        'version': 'version'
     }
 
     def __init__(self, _configuration=None, **kwargs):  # noqa: E501
@@ -65,6 +69,7 @@ class ExtendPaymentConfiguration(object):
         self._configuration = _configuration
 
         self._app_id = None
+        self._billing_method = None
         self._connection_instance_id = None
         self._currency = None
         self._duration_end = None
@@ -74,9 +79,11 @@ class ExtendPaymentConfiguration(object):
         self._payment_methods = None
         self._payment_mode = None
         self._tab_role = None
+        self._version = None
         self.discriminator = None
 
         setattr(self, "_{}".format('app_id'), kwargs.get('app_id', None))
+        setattr(self, "_{}".format('billing_method'), kwargs.get('billing_method', None))
         setattr(self, "_{}".format('connection_instance_id'), kwargs.get('connection_instance_id', None))
         setattr(self, "_{}".format('currency'), kwargs.get('currency', None))
         setattr(self, "_{}".format('duration_end'), kwargs.get('duration_end', None))
@@ -86,6 +93,7 @@ class ExtendPaymentConfiguration(object):
         setattr(self, "_{}".format('payment_methods'), kwargs.get('payment_methods', None))
         setattr(self, "_{}".format('payment_mode'), kwargs.get('payment_mode', None))
         setattr(self, "_{}".format('tab_role'), kwargs.get('tab_role', None))
+        setattr(self, "_{}".format('version'), kwargs.get('version', None))
 
     @property
     def app_id(self):
@@ -109,6 +117,29 @@ class ExtendPaymentConfiguration(object):
         """
 
         self._app_id = app_id
+
+    @property
+    def billing_method(self):
+        """Gets the billing_method of this ExtendPaymentConfiguration.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The billing_method of this ExtendPaymentConfiguration.  # noqa: E501
+        :rtype: str
+        """
+        return self._billing_method
+
+    @billing_method.setter
+    def billing_method(self, billing_method):
+        """Sets the billing_method of this ExtendPaymentConfiguration.
+
+          # noqa: E501
+
+        :param billing_method: The billing_method of this ExtendPaymentConfiguration.  # noqa: E501
+        :type: str
+        """
+
+        self._billing_method = billing_method
 
     @property
     def connection_instance_id(self):
@@ -316,6 +347,29 @@ class ExtendPaymentConfiguration(object):
         """
 
         self._tab_role = tab_role
+
+    @property
+    def version(self):
+        """Gets the version of this ExtendPaymentConfiguration.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The version of this ExtendPaymentConfiguration.  # noqa: E501
+        :rtype: str
+        """
+        return self._version
+
+    @version.setter
+    def version(self, version):
+        """Sets the version of this ExtendPaymentConfiguration.
+
+          # noqa: E501
+
+        :param version: The version of this ExtendPaymentConfiguration.  # noqa: E501
+        :type: str
+        """
+
+        self._version = version
 
     def to_dict(self):
         """Returns the model properties as a dict"""
