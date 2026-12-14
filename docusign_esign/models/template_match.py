@@ -33,15 +33,25 @@ class TemplateMatch(object):
                             and the value is json key in definition.
     """
     swagger_types = {
+        'collapsed': 'str',
         'document_end_page': 'str',
         'document_start_page': 'str',
-        'match_percentage': 'str'
+        'match_percentage': 'str',
+        'selected': 'str',
+        'template_document_id': 'str',
+        'template_end_page': 'str',
+        'template_start_page': 'str'
     }
 
     attribute_map = {
+        'collapsed': 'collapsed',
         'document_end_page': 'documentEndPage',
         'document_start_page': 'documentStartPage',
-        'match_percentage': 'matchPercentage'
+        'match_percentage': 'matchPercentage',
+        'selected': 'selected',
+        'template_document_id': 'templateDocumentId',
+        'template_end_page': 'templateEndPage',
+        'template_start_page': 'templateStartPage'
     }
 
     def __init__(self, _configuration=None, **kwargs):  # noqa: E501
@@ -50,14 +60,47 @@ class TemplateMatch(object):
             _configuration = Configuration()
         self._configuration = _configuration
 
+        self._collapsed = None
         self._document_end_page = None
         self._document_start_page = None
         self._match_percentage = None
+        self._selected = None
+        self._template_document_id = None
+        self._template_end_page = None
+        self._template_start_page = None
         self.discriminator = None
 
+        setattr(self, "_{}".format('collapsed'), kwargs.get('collapsed', None))
         setattr(self, "_{}".format('document_end_page'), kwargs.get('document_end_page', None))
         setattr(self, "_{}".format('document_start_page'), kwargs.get('document_start_page', None))
         setattr(self, "_{}".format('match_percentage'), kwargs.get('match_percentage', None))
+        setattr(self, "_{}".format('selected'), kwargs.get('selected', None))
+        setattr(self, "_{}".format('template_document_id'), kwargs.get('template_document_id', None))
+        setattr(self, "_{}".format('template_end_page'), kwargs.get('template_end_page', None))
+        setattr(self, "_{}".format('template_start_page'), kwargs.get('template_start_page', None))
+
+    @property
+    def collapsed(self):
+        """Gets the collapsed of this TemplateMatch.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The collapsed of this TemplateMatch.  # noqa: E501
+        :rtype: str
+        """
+        return self._collapsed
+
+    @collapsed.setter
+    def collapsed(self, collapsed):
+        """Sets the collapsed of this TemplateMatch.
+
+          # noqa: E501
+
+        :param collapsed: The collapsed of this TemplateMatch.  # noqa: E501
+        :type: str
+        """
+
+        self._collapsed = collapsed
 
     @property
     def document_end_page(self):
@@ -127,6 +170,98 @@ class TemplateMatch(object):
         """
 
         self._match_percentage = match_percentage
+
+    @property
+    def selected(self):
+        """Gets the selected of this TemplateMatch.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The selected of this TemplateMatch.  # noqa: E501
+        :rtype: str
+        """
+        return self._selected
+
+    @selected.setter
+    def selected(self, selected):
+        """Sets the selected of this TemplateMatch.
+
+          # noqa: E501
+
+        :param selected: The selected of this TemplateMatch.  # noqa: E501
+        :type: str
+        """
+
+        self._selected = selected
+
+    @property
+    def template_document_id(self):
+        """Gets the template_document_id of this TemplateMatch.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The template_document_id of this TemplateMatch.  # noqa: E501
+        :rtype: str
+        """
+        return self._template_document_id
+
+    @template_document_id.setter
+    def template_document_id(self, template_document_id):
+        """Sets the template_document_id of this TemplateMatch.
+
+          # noqa: E501
+
+        :param template_document_id: The template_document_id of this TemplateMatch.  # noqa: E501
+        :type: str
+        """
+
+        self._template_document_id = template_document_id
+
+    @property
+    def template_end_page(self):
+        """Gets the template_end_page of this TemplateMatch.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The template_end_page of this TemplateMatch.  # noqa: E501
+        :rtype: str
+        """
+        return self._template_end_page
+
+    @template_end_page.setter
+    def template_end_page(self, template_end_page):
+        """Sets the template_end_page of this TemplateMatch.
+
+          # noqa: E501
+
+        :param template_end_page: The template_end_page of this TemplateMatch.  # noqa: E501
+        :type: str
+        """
+
+        self._template_end_page = template_end_page
+
+    @property
+    def template_start_page(self):
+        """Gets the template_start_page of this TemplateMatch.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The template_start_page of this TemplateMatch.  # noqa: E501
+        :rtype: str
+        """
+        return self._template_start_page
+
+    @template_start_page.setter
+    def template_start_page(self, template_start_page):
+        """Sets the template_start_page of this TemplateMatch.
+
+          # noqa: E501
+
+        :param template_start_page: The template_start_page of this TemplateMatch.  # noqa: E501
+        :type: str
+        """
+
+        self._template_start_page = template_start_page
 
     def to_dict(self):
         """Returns the model properties as a dict"""

@@ -3,6 +3,23 @@ All notable changes to this project will be documented in this file.
 
 See [DocuSign Support Center](https://support.docusign.com/en/releasenotes/) for Product Release Notes.
 
+## [v9.0.0] - eSignature API v2.1-26.4.00.02 - 2026-12-10
+### Breaking Changes
+- Removed InsightsApi and its recommendation endpoints.
+- Removed template completion rate methods from TemplatesApi (get_completion_rate_for_template and get_completion_rate_for_template_owner, including their with_http_info variants).
+- Removed models: RecommendationInfo, RecommendationsListRequest, RecommendationsListResponse, SenderCompletionInfo, TemplateCompletionInfo, TemplateCompletionRateResponse, and UserCompletionRateResponse.
+- Replaced envelope_classification with envelope_features on Envelope, EnvelopeDefinition, EnvelopeGenAndSend, and EnvelopeTemplate.
+- Removed view_only_account_admin_pages from AccountManagementGranular, and removed can_view_only_account_admin_pages (and its metadata) from UserAccountManagementGranularInformation.
+
+### Added
+- Added prefer_svg query parameter to page image methods in EnvelopesApi and TemplatesApi.
+- Added matching_mode query parameter to list_templates and list_templates_for_document in EnvelopesApi.
+- Added new properties on TemplateInformation (matching_mode), TemplateMatch (collapsed, selected, template_document_id, template_end_page, template_start_page), ExtendPaymentConfiguration (billing_method, version), ExtendPaymentLineItem (mode), and account/user settings models (AccountSettingsInformation, AccountManagementGranular, AccountRoleSettings, AccountUISettings, and UserAccountManagementGranularInformation).
+
+### Changed
+- Added support for version v2.1-26.4.00.02 of the DocuSign eSignature API.
+- Updated the SDK release version to 9.0.0.
+
 ## [v8.0.0] - eSignature API v2.1-26.3.01.02 - 2026-10-16
 ### Changed
 - Added support for version v2.1-26.3.01.02 of the DocuSign ESignature API.

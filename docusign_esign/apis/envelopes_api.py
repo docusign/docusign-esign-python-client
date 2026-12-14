@@ -7867,6 +7867,7 @@ class EnvelopesApi(object):
         :param str dpi: Sets the dpi for the image.
         :param str max_height: Sets the maximum height for the page image in pixels. The dpi is recalculated based on this setting.
         :param str max_width: Sets the maximum width for the page image in pixels. The dpi is recalculated based on this setting.
+        :param str prefer_svg: When set to **true**, requests the page image in SVG format instead of PNG, even when vectorized page rendering is not enabled for the account. SVG is returned only when SVG rendering is supported by the current document processing engine; otherwise a PNG image is returned. When **false** or omitted, the default format is used. The format of the returned image is indicated by the `Content-Type` response header (single page) or the `mimeType` property (multiple pages).
         :param str show_changes:
         :return: file
                  If the method is called asynchronously,
@@ -7900,13 +7901,14 @@ class EnvelopesApi(object):
         :param str dpi: Sets the dpi for the image.
         :param str max_height: Sets the maximum height for the page image in pixels. The dpi is recalculated based on this setting.
         :param str max_width: Sets the maximum width for the page image in pixels. The dpi is recalculated based on this setting.
+        :param str prefer_svg: When set to **true**, requests the page image in SVG format instead of PNG, even when vectorized page rendering is not enabled for the account. SVG is returned only when SVG rendering is supported by the current document processing engine; otherwise a PNG image is returned. When **false** or omitted, the default format is used. The format of the returned image is indicated by the `Content-Type` response header (single page) or the `mimeType` property (multiple pages).
         :param str show_changes:
         :return: file
                  If the method is called asynchronously,
                  returns the request thread.
         """
 
-        all_params = ['account_id', 'document_id', 'envelope_id', 'page_number', 'dpi', 'max_height', 'max_width', 'show_changes']
+        all_params = ['account_id', 'document_id', 'envelope_id', 'page_number', 'dpi', 'max_height', 'max_width', 'prefer_svg', 'show_changes']
         all_params.append('callback')
         all_params.append('_return_http_data_only')
         all_params.append('_preload_content')
@@ -7955,6 +7957,8 @@ class EnvelopesApi(object):
             query_params['max_height'] = params['max_height']
         if 'max_width' in params:
             query_params['max_width'] = params['max_width']
+        if 'prefer_svg' in params:
+            query_params['prefer_svg'] = params['prefer_svg']
         if 'show_changes' in params:
             query_params['show_changes'] = params['show_changes']
 
@@ -10048,6 +10052,7 @@ class EnvelopesApi(object):
         :param str max_height:
         :param str max_width:
         :param str nocache:
+        :param str prefer_svg: When set to **true**, requests the page image in SVG format instead of PNG, even when vectorized page rendering is not enabled for the account. SVG is returned only when SVG rendering is supported by the current document processing engine; otherwise a PNG image is returned. When **false** or omitted, the default format is used. The format of the returned image is indicated by the `Content-Type` response header (single page) or the `mimeType` property (multiple pages).
         :param str show_changes:
         :param str start_position:
         :return: PageImages
@@ -10083,6 +10088,7 @@ class EnvelopesApi(object):
         :param str max_height:
         :param str max_width:
         :param str nocache:
+        :param str prefer_svg: When set to **true**, requests the page image in SVG format instead of PNG, even when vectorized page rendering is not enabled for the account. SVG is returned only when SVG rendering is supported by the current document processing engine; otherwise a PNG image is returned. When **false** or omitted, the default format is used. The format of the returned image is indicated by the `Content-Type` response header (single page) or the `mimeType` property (multiple pages).
         :param str show_changes:
         :param str start_position:
         :return: PageImages
@@ -10090,7 +10096,7 @@ class EnvelopesApi(object):
                  returns the request thread.
         """
 
-        all_params = ['account_id', 'document_id', 'envelope_id', 'count', 'dpi', 'max_height', 'max_width', 'nocache', 'show_changes', 'start_position']
+        all_params = ['account_id', 'document_id', 'envelope_id', 'count', 'dpi', 'max_height', 'max_width', 'nocache', 'prefer_svg', 'show_changes', 'start_position']
         all_params.append('callback')
         all_params.append('_return_http_data_only')
         all_params.append('_preload_content')
@@ -10138,6 +10144,8 @@ class EnvelopesApi(object):
             query_params['max_width'] = params['max_width']
         if 'nocache' in params:
             query_params['nocache'] = params['nocache']
+        if 'prefer_svg' in params:
+            query_params['prefer_svg'] = params['prefer_svg']
         if 'show_changes' in params:
             query_params['show_changes'] = params['show_changes']
         if 'start_position' in params:
@@ -12596,6 +12604,7 @@ class EnvelopesApi(object):
         :param str account_id: The external account number (int) or account ID Guid. (required)
         :param str envelope_id: The envelopeId Guid of the envelope being accessed. (required)
         :param str include: The possible values are:  matching_applied - This returns template matching information for the template.
+        :param str matching_mode:
         :return: TemplateInformation
                  If the method is called asynchronously,
                  returns the request thread.
@@ -12624,12 +12633,13 @@ class EnvelopesApi(object):
         :param str account_id: The external account number (int) or account ID Guid. (required)
         :param str envelope_id: The envelopeId Guid of the envelope being accessed. (required)
         :param str include: The possible values are:  matching_applied - This returns template matching information for the template.
+        :param str matching_mode:
         :return: TemplateInformation
                  If the method is called asynchronously,
                  returns the request thread.
         """
 
-        all_params = ['account_id', 'envelope_id', 'include']
+        all_params = ['account_id', 'envelope_id', 'include', 'matching_mode']
         all_params.append('callback')
         all_params.append('_return_http_data_only')
         all_params.append('_preload_content')
@@ -12664,6 +12674,8 @@ class EnvelopesApi(object):
         query_params = {}
         if 'include' in params:
             query_params['include'] = params['include']
+        if 'matching_mode' in params:
+            query_params['matching_mode'] = params['matching_mode']
 
         header_params = {}
 
@@ -12711,6 +12723,7 @@ class EnvelopesApi(object):
         :param str document_id: The ID of the document being accessed. (required)
         :param str envelope_id: The envelopeId Guid of the envelope being accessed. (required)
         :param str include:
+        :param str matching_mode:
         :return: TemplateInformation
                  If the method is called asynchronously,
                  returns the request thread.
@@ -12740,12 +12753,13 @@ class EnvelopesApi(object):
         :param str document_id: The ID of the document being accessed. (required)
         :param str envelope_id: The envelopeId Guid of the envelope being accessed. (required)
         :param str include:
+        :param str matching_mode:
         :return: TemplateInformation
                  If the method is called asynchronously,
                  returns the request thread.
         """
 
-        all_params = ['account_id', 'document_id', 'envelope_id', 'include']
+        all_params = ['account_id', 'document_id', 'envelope_id', 'include', 'matching_mode']
         all_params.append('callback')
         all_params.append('_return_http_data_only')
         all_params.append('_preload_content')
@@ -12785,6 +12799,8 @@ class EnvelopesApi(object):
         query_params = {}
         if 'include' in params:
             query_params['include'] = params['include']
+        if 'matching_mode' in params:
+            query_params['matching_mode'] = params['matching_mode']
 
         header_params = {}
 
