@@ -33,10 +33,12 @@ class TemplateInformation(object):
                             and the value is json key in definition.
     """
     swagger_types = {
+        'matching_mode': 'str',
         'templates': 'list[TemplateSummary]'
     }
 
     attribute_map = {
+        'matching_mode': 'matchingMode',
         'templates': 'templates'
     }
 
@@ -46,10 +48,35 @@ class TemplateInformation(object):
             _configuration = Configuration()
         self._configuration = _configuration
 
+        self._matching_mode = None
         self._templates = None
         self.discriminator = None
 
+        setattr(self, "_{}".format('matching_mode'), kwargs.get('matching_mode', None))
         setattr(self, "_{}".format('templates'), kwargs.get('templates', None))
+
+    @property
+    def matching_mode(self):
+        """Gets the matching_mode of this TemplateInformation.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The matching_mode of this TemplateInformation.  # noqa: E501
+        :rtype: str
+        """
+        return self._matching_mode
+
+    @matching_mode.setter
+    def matching_mode(self, matching_mode):
+        """Sets the matching_mode of this TemplateInformation.
+
+          # noqa: E501
+
+        :param matching_mode: The matching_mode of this TemplateInformation.  # noqa: E501
+        :type: str
+        """
+
+        self._matching_mode = matching_mode
 
     @property
     def templates(self):

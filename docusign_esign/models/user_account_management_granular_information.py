@@ -59,8 +59,10 @@ class UserAccountManagementGranularInformation(object):
         'can_manage_stamps_metadata': 'SettingsMetadata',
         'can_manage_users': 'str',
         'can_manage_users_metadata': 'SettingsMetadata',
-        'can_view_only_account_admin_pages': 'str',
-        'can_view_only_account_admin_pages_metadata': 'SettingsMetadata',
+        'can_reset_passwords': 'str',
+        'can_reset_passwords_metadata': 'SettingsMetadata',
+        'can_view_all_admin_data': 'str',
+        'can_view_all_admin_data_metadata': 'SettingsMetadata',
         'can_view_users': 'str'
     }
 
@@ -91,8 +93,10 @@ class UserAccountManagementGranularInformation(object):
         'can_manage_stamps_metadata': 'canManageStampsMetadata',
         'can_manage_users': 'canManageUsers',
         'can_manage_users_metadata': 'canManageUsersMetadata',
-        'can_view_only_account_admin_pages': 'canViewOnlyAccountAdminPages',
-        'can_view_only_account_admin_pages_metadata': 'canViewOnlyAccountAdminPagesMetadata',
+        'can_reset_passwords': 'canResetPasswords',
+        'can_reset_passwords_metadata': 'canResetPasswordsMetadata',
+        'can_view_all_admin_data': 'canViewAllAdminData',
+        'can_view_all_admin_data_metadata': 'canViewAllAdminDataMetadata',
         'can_view_users': 'canViewUsers'
     }
 
@@ -128,8 +132,10 @@ class UserAccountManagementGranularInformation(object):
         self._can_manage_stamps_metadata = None
         self._can_manage_users = None
         self._can_manage_users_metadata = None
-        self._can_view_only_account_admin_pages = None
-        self._can_view_only_account_admin_pages_metadata = None
+        self._can_reset_passwords = None
+        self._can_reset_passwords_metadata = None
+        self._can_view_all_admin_data = None
+        self._can_view_all_admin_data_metadata = None
         self._can_view_users = None
         self.discriminator = None
 
@@ -159,8 +165,10 @@ class UserAccountManagementGranularInformation(object):
         setattr(self, "_{}".format('can_manage_stamps_metadata'), kwargs.get('can_manage_stamps_metadata', None))
         setattr(self, "_{}".format('can_manage_users'), kwargs.get('can_manage_users', None))
         setattr(self, "_{}".format('can_manage_users_metadata'), kwargs.get('can_manage_users_metadata', None))
-        setattr(self, "_{}".format('can_view_only_account_admin_pages'), kwargs.get('can_view_only_account_admin_pages', None))
-        setattr(self, "_{}".format('can_view_only_account_admin_pages_metadata'), kwargs.get('can_view_only_account_admin_pages_metadata', None))
+        setattr(self, "_{}".format('can_reset_passwords'), kwargs.get('can_reset_passwords', None))
+        setattr(self, "_{}".format('can_reset_passwords_metadata'), kwargs.get('can_reset_passwords_metadata', None))
+        setattr(self, "_{}".format('can_view_all_admin_data'), kwargs.get('can_view_all_admin_data', None))
+        setattr(self, "_{}".format('can_view_all_admin_data_metadata'), kwargs.get('can_view_all_admin_data_metadata', None))
         setattr(self, "_{}".format('can_view_users'), kwargs.get('can_view_users', None))
 
     @property
@@ -762,50 +770,96 @@ class UserAccountManagementGranularInformation(object):
         self._can_manage_users_metadata = can_manage_users_metadata
 
     @property
-    def can_view_only_account_admin_pages(self):
-        """Gets the can_view_only_account_admin_pages of this UserAccountManagementGranularInformation.  # noqa: E501
+    def can_reset_passwords(self):
+        """Gets the can_reset_passwords of this UserAccountManagementGranularInformation.  # noqa: E501
 
           # noqa: E501
 
-        :return: The can_view_only_account_admin_pages of this UserAccountManagementGranularInformation.  # noqa: E501
+        :return: The can_reset_passwords of this UserAccountManagementGranularInformation.  # noqa: E501
         :rtype: str
         """
-        return self._can_view_only_account_admin_pages
+        return self._can_reset_passwords
 
-    @can_view_only_account_admin_pages.setter
-    def can_view_only_account_admin_pages(self, can_view_only_account_admin_pages):
-        """Sets the can_view_only_account_admin_pages of this UserAccountManagementGranularInformation.
+    @can_reset_passwords.setter
+    def can_reset_passwords(self, can_reset_passwords):
+        """Sets the can_reset_passwords of this UserAccountManagementGranularInformation.
 
           # noqa: E501
 
-        :param can_view_only_account_admin_pages: The can_view_only_account_admin_pages of this UserAccountManagementGranularInformation.  # noqa: E501
+        :param can_reset_passwords: The can_reset_passwords of this UserAccountManagementGranularInformation.  # noqa: E501
         :type: str
         """
 
-        self._can_view_only_account_admin_pages = can_view_only_account_admin_pages
+        self._can_reset_passwords = can_reset_passwords
 
     @property
-    def can_view_only_account_admin_pages_metadata(self):
-        """Gets the can_view_only_account_admin_pages_metadata of this UserAccountManagementGranularInformation.  # noqa: E501
+    def can_reset_passwords_metadata(self):
+        """Gets the can_reset_passwords_metadata of this UserAccountManagementGranularInformation.  # noqa: E501
 
           # noqa: E501
 
-        :return: The can_view_only_account_admin_pages_metadata of this UserAccountManagementGranularInformation.  # noqa: E501
+        :return: The can_reset_passwords_metadata of this UserAccountManagementGranularInformation.  # noqa: E501
         :rtype: SettingsMetadata
         """
-        return self._can_view_only_account_admin_pages_metadata
+        return self._can_reset_passwords_metadata
 
-    @can_view_only_account_admin_pages_metadata.setter
-    def can_view_only_account_admin_pages_metadata(self, can_view_only_account_admin_pages_metadata):
-        """Sets the can_view_only_account_admin_pages_metadata of this UserAccountManagementGranularInformation.
+    @can_reset_passwords_metadata.setter
+    def can_reset_passwords_metadata(self, can_reset_passwords_metadata):
+        """Sets the can_reset_passwords_metadata of this UserAccountManagementGranularInformation.
 
           # noqa: E501
 
-        :param can_view_only_account_admin_pages_metadata: The can_view_only_account_admin_pages_metadata of this UserAccountManagementGranularInformation.  # noqa: E501
+        :param can_reset_passwords_metadata: The can_reset_passwords_metadata of this UserAccountManagementGranularInformation.  # noqa: E501
         :type: SettingsMetadata
         """
 
-        self._can_view_only_account_admin_pages_metadata = can_view_only_account_admin_pages_metadata
+        self._can_reset_passwords_metadata = can_reset_passwords_metadata
+
+    @property
+    def can_view_all_admin_data(self):
+        """Gets the can_view_all_admin_data of this UserAccountManagementGranularInformation.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The can_view_all_admin_data of this UserAccountManagementGranularInformation.  # noqa: E501
+        :rtype: str
+        """
+        return self._can_view_all_admin_data
+
+    @can_view_all_admin_data.setter
+    def can_view_all_admin_data(self, can_view_all_admin_data):
+        """Sets the can_view_all_admin_data of this UserAccountManagementGranularInformation.
+
+          # noqa: E501
+
+        :param can_view_all_admin_data: The can_view_all_admin_data of this UserAccountManagementGranularInformation.  # noqa: E501
+        :type: str
+        """
+
+        self._can_view_all_admin_data = can_view_all_admin_data
+
+    @property
+    def can_view_all_admin_data_metadata(self):
+        """Gets the can_view_all_admin_data_metadata of this UserAccountManagementGranularInformation.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The can_view_all_admin_data_metadata of this UserAccountManagementGranularInformation.  # noqa: E501
+        :rtype: SettingsMetadata
+        """
+        return self._can_view_all_admin_data_metadata
+
+    @can_view_all_admin_data_metadata.setter
+    def can_view_all_admin_data_metadata(self, can_view_all_admin_data_metadata):
+        """Sets the can_view_all_admin_data_metadata of this UserAccountManagementGranularInformation.
+
+          # noqa: E501
+
+        :param can_view_all_admin_data_metadata: The can_view_all_admin_data_metadata of this UserAccountManagementGranularInformation.  # noqa: E501
+        :type: SettingsMetadata
+        """
+
+        self._can_view_all_admin_data_metadata = can_view_all_admin_data_metadata
 
     @property
     def can_view_users(self):

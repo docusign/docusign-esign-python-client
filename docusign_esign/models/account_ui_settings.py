@@ -61,6 +61,8 @@ class AccountUISettings(object):
         'hide_use_a_template_in_prepare': 'str',
         'hide_use_a_template_in_prepare_metadata': 'SettingsMetadata',
         'hide_use_a_template_metadata': 'SettingsMetadata',
+        'is_network_config_custodian': 'str',
+        'is_network_config_custodian_metadata': 'SettingsMetadata',
         'order_based_recipient_id_generation': 'str',
         'order_based_recipient_id_generation_metadata': 'SettingsMetadata',
         'remove_envelope_forwarding': 'str',
@@ -100,6 +102,8 @@ class AccountUISettings(object):
         'hide_use_a_template_in_prepare': 'hideUseATemplateInPrepare',
         'hide_use_a_template_in_prepare_metadata': 'hideUseATemplateInPrepareMetadata',
         'hide_use_a_template_metadata': 'hideUseATemplateMetadata',
+        'is_network_config_custodian': 'isNetworkConfigCustodian',
+        'is_network_config_custodian_metadata': 'isNetworkConfigCustodianMetadata',
         'order_based_recipient_id_generation': 'orderBasedRecipientIdGeneration',
         'order_based_recipient_id_generation_metadata': 'orderBasedRecipientIdGenerationMetadata',
         'remove_envelope_forwarding': 'removeEnvelopeForwarding',
@@ -144,6 +148,8 @@ class AccountUISettings(object):
         self._hide_use_a_template_in_prepare = None
         self._hide_use_a_template_in_prepare_metadata = None
         self._hide_use_a_template_metadata = None
+        self._is_network_config_custodian = None
+        self._is_network_config_custodian_metadata = None
         self._order_based_recipient_id_generation = None
         self._order_based_recipient_id_generation_metadata = None
         self._remove_envelope_forwarding = None
@@ -182,6 +188,8 @@ class AccountUISettings(object):
         setattr(self, "_{}".format('hide_use_a_template_in_prepare'), kwargs.get('hide_use_a_template_in_prepare', None))
         setattr(self, "_{}".format('hide_use_a_template_in_prepare_metadata'), kwargs.get('hide_use_a_template_in_prepare_metadata', None))
         setattr(self, "_{}".format('hide_use_a_template_metadata'), kwargs.get('hide_use_a_template_metadata', None))
+        setattr(self, "_{}".format('is_network_config_custodian'), kwargs.get('is_network_config_custodian', None))
+        setattr(self, "_{}".format('is_network_config_custodian_metadata'), kwargs.get('is_network_config_custodian_metadata', None))
         setattr(self, "_{}".format('order_based_recipient_id_generation'), kwargs.get('order_based_recipient_id_generation', None))
         setattr(self, "_{}".format('order_based_recipient_id_generation_metadata'), kwargs.get('order_based_recipient_id_generation_metadata', None))
         setattr(self, "_{}".format('remove_envelope_forwarding'), kwargs.get('remove_envelope_forwarding', None))
@@ -834,6 +842,52 @@ class AccountUISettings(object):
         """
 
         self._hide_use_a_template_metadata = hide_use_a_template_metadata
+
+    @property
+    def is_network_config_custodian(self):
+        """Gets the is_network_config_custodian of this AccountUISettings.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The is_network_config_custodian of this AccountUISettings.  # noqa: E501
+        :rtype: str
+        """
+        return self._is_network_config_custodian
+
+    @is_network_config_custodian.setter
+    def is_network_config_custodian(self, is_network_config_custodian):
+        """Sets the is_network_config_custodian of this AccountUISettings.
+
+          # noqa: E501
+
+        :param is_network_config_custodian: The is_network_config_custodian of this AccountUISettings.  # noqa: E501
+        :type: str
+        """
+
+        self._is_network_config_custodian = is_network_config_custodian
+
+    @property
+    def is_network_config_custodian_metadata(self):
+        """Gets the is_network_config_custodian_metadata of this AccountUISettings.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The is_network_config_custodian_metadata of this AccountUISettings.  # noqa: E501
+        :rtype: SettingsMetadata
+        """
+        return self._is_network_config_custodian_metadata
+
+    @is_network_config_custodian_metadata.setter
+    def is_network_config_custodian_metadata(self, is_network_config_custodian_metadata):
+        """Sets the is_network_config_custodian_metadata of this AccountUISettings.
+
+          # noqa: E501
+
+        :param is_network_config_custodian_metadata: The is_network_config_custodian_metadata of this AccountUISettings.  # noqa: E501
+        :type: SettingsMetadata
+        """
+
+        self._is_network_config_custodian_metadata = is_network_config_custodian_metadata
 
     @property
     def order_based_recipient_id_generation(self):

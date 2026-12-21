@@ -59,8 +59,11 @@ class AccountManagementGranular(object):
         'allow_manage_stamps_metadata': 'SettingsMetadata',
         'allow_manage_users': 'str',
         'allow_manage_users_metadata': 'SettingsMetadata',
-        'allow_view_users': 'str',
-        'view_only_account_admin_pages': 'str'
+        'allow_reset_passwords': 'str',
+        'allow_reset_passwords_metadata': 'SettingsMetadata',
+        'allow_view_all_admin_data': 'str',
+        'allow_view_all_admin_data_metadata': 'SettingsMetadata',
+        'allow_view_users': 'str'
     }
 
     attribute_map = {
@@ -90,8 +93,11 @@ class AccountManagementGranular(object):
         'allow_manage_stamps_metadata': 'allowManageStampsMetadata',
         'allow_manage_users': 'allowManageUsers',
         'allow_manage_users_metadata': 'allowManageUsersMetadata',
-        'allow_view_users': 'allowViewUsers',
-        'view_only_account_admin_pages': 'viewOnlyAccountAdminPages'
+        'allow_reset_passwords': 'allowResetPasswords',
+        'allow_reset_passwords_metadata': 'allowResetPasswordsMetadata',
+        'allow_view_all_admin_data': 'allowViewAllAdminData',
+        'allow_view_all_admin_data_metadata': 'allowViewAllAdminDataMetadata',
+        'allow_view_users': 'allowViewUsers'
     }
 
     def __init__(self, _configuration=None, **kwargs):  # noqa: E501
@@ -126,8 +132,11 @@ class AccountManagementGranular(object):
         self._allow_manage_stamps_metadata = None
         self._allow_manage_users = None
         self._allow_manage_users_metadata = None
+        self._allow_reset_passwords = None
+        self._allow_reset_passwords_metadata = None
+        self._allow_view_all_admin_data = None
+        self._allow_view_all_admin_data_metadata = None
         self._allow_view_users = None
-        self._view_only_account_admin_pages = None
         self.discriminator = None
 
         setattr(self, "_{}".format('allow_manage_account_security_settings'), kwargs.get('allow_manage_account_security_settings', None))
@@ -156,8 +165,11 @@ class AccountManagementGranular(object):
         setattr(self, "_{}".format('allow_manage_stamps_metadata'), kwargs.get('allow_manage_stamps_metadata', None))
         setattr(self, "_{}".format('allow_manage_users'), kwargs.get('allow_manage_users', None))
         setattr(self, "_{}".format('allow_manage_users_metadata'), kwargs.get('allow_manage_users_metadata', None))
+        setattr(self, "_{}".format('allow_reset_passwords'), kwargs.get('allow_reset_passwords', None))
+        setattr(self, "_{}".format('allow_reset_passwords_metadata'), kwargs.get('allow_reset_passwords_metadata', None))
+        setattr(self, "_{}".format('allow_view_all_admin_data'), kwargs.get('allow_view_all_admin_data', None))
+        setattr(self, "_{}".format('allow_view_all_admin_data_metadata'), kwargs.get('allow_view_all_admin_data_metadata', None))
         setattr(self, "_{}".format('allow_view_users'), kwargs.get('allow_view_users', None))
-        setattr(self, "_{}".format('view_only_account_admin_pages'), kwargs.get('view_only_account_admin_pages', None))
 
     @property
     def allow_manage_account_security_settings(self):
@@ -758,6 +770,98 @@ class AccountManagementGranular(object):
         self._allow_manage_users_metadata = allow_manage_users_metadata
 
     @property
+    def allow_reset_passwords(self):
+        """Gets the allow_reset_passwords of this AccountManagementGranular.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The allow_reset_passwords of this AccountManagementGranular.  # noqa: E501
+        :rtype: str
+        """
+        return self._allow_reset_passwords
+
+    @allow_reset_passwords.setter
+    def allow_reset_passwords(self, allow_reset_passwords):
+        """Sets the allow_reset_passwords of this AccountManagementGranular.
+
+          # noqa: E501
+
+        :param allow_reset_passwords: The allow_reset_passwords of this AccountManagementGranular.  # noqa: E501
+        :type: str
+        """
+
+        self._allow_reset_passwords = allow_reset_passwords
+
+    @property
+    def allow_reset_passwords_metadata(self):
+        """Gets the allow_reset_passwords_metadata of this AccountManagementGranular.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The allow_reset_passwords_metadata of this AccountManagementGranular.  # noqa: E501
+        :rtype: SettingsMetadata
+        """
+        return self._allow_reset_passwords_metadata
+
+    @allow_reset_passwords_metadata.setter
+    def allow_reset_passwords_metadata(self, allow_reset_passwords_metadata):
+        """Sets the allow_reset_passwords_metadata of this AccountManagementGranular.
+
+          # noqa: E501
+
+        :param allow_reset_passwords_metadata: The allow_reset_passwords_metadata of this AccountManagementGranular.  # noqa: E501
+        :type: SettingsMetadata
+        """
+
+        self._allow_reset_passwords_metadata = allow_reset_passwords_metadata
+
+    @property
+    def allow_view_all_admin_data(self):
+        """Gets the allow_view_all_admin_data of this AccountManagementGranular.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The allow_view_all_admin_data of this AccountManagementGranular.  # noqa: E501
+        :rtype: str
+        """
+        return self._allow_view_all_admin_data
+
+    @allow_view_all_admin_data.setter
+    def allow_view_all_admin_data(self, allow_view_all_admin_data):
+        """Sets the allow_view_all_admin_data of this AccountManagementGranular.
+
+          # noqa: E501
+
+        :param allow_view_all_admin_data: The allow_view_all_admin_data of this AccountManagementGranular.  # noqa: E501
+        :type: str
+        """
+
+        self._allow_view_all_admin_data = allow_view_all_admin_data
+
+    @property
+    def allow_view_all_admin_data_metadata(self):
+        """Gets the allow_view_all_admin_data_metadata of this AccountManagementGranular.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The allow_view_all_admin_data_metadata of this AccountManagementGranular.  # noqa: E501
+        :rtype: SettingsMetadata
+        """
+        return self._allow_view_all_admin_data_metadata
+
+    @allow_view_all_admin_data_metadata.setter
+    def allow_view_all_admin_data_metadata(self, allow_view_all_admin_data_metadata):
+        """Sets the allow_view_all_admin_data_metadata of this AccountManagementGranular.
+
+          # noqa: E501
+
+        :param allow_view_all_admin_data_metadata: The allow_view_all_admin_data_metadata of this AccountManagementGranular.  # noqa: E501
+        :type: SettingsMetadata
+        """
+
+        self._allow_view_all_admin_data_metadata = allow_view_all_admin_data_metadata
+
+    @property
     def allow_view_users(self):
         """Gets the allow_view_users of this AccountManagementGranular.  # noqa: E501
 
@@ -779,29 +883,6 @@ class AccountManagementGranular(object):
         """
 
         self._allow_view_users = allow_view_users
-
-    @property
-    def view_only_account_admin_pages(self):
-        """Gets the view_only_account_admin_pages of this AccountManagementGranular.  # noqa: E501
-
-          # noqa: E501
-
-        :return: The view_only_account_admin_pages of this AccountManagementGranular.  # noqa: E501
-        :rtype: str
-        """
-        return self._view_only_account_admin_pages
-
-    @view_only_account_admin_pages.setter
-    def view_only_account_admin_pages(self, view_only_account_admin_pages):
-        """Sets the view_only_account_admin_pages of this AccountManagementGranular.
-
-          # noqa: E501
-
-        :param view_only_account_admin_pages: The view_only_account_admin_pages of this AccountManagementGranular.  # noqa: E501
-        :type: str
-        """
-
-        self._view_only_account_admin_pages = view_only_account_admin_pages
 
     def to_dict(self):
         """Returns the model properties as a dict"""

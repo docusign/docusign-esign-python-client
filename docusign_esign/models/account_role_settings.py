@@ -100,6 +100,8 @@ class AccountRoleSettings(object):
         'can_manage_agreement_desk_request_setting_metadata': 'SettingsMetadata',
         'can_send_envelopes_via_sms': 'str',
         'can_send_envelopes_via_sms_metadata': 'SettingsMetadata',
+        'can_view_trust_records': 'str',
+        'can_view_trust_records_metadata': 'SettingsMetadata',
         'disable_document_upload': 'str',
         'disable_document_upload_metadata': 'SettingsMetadata',
         'disable_other_actions': 'str',
@@ -205,6 +207,8 @@ class AccountRoleSettings(object):
         'can_manage_agreement_desk_request_setting_metadata': 'canManageAgreementDeskRequestSettingMetadata',
         'can_send_envelopes_via_sms': 'canSendEnvelopesViaSMS',
         'can_send_envelopes_via_sms_metadata': 'canSendEnvelopesViaSMSMetadata',
+        'can_view_trust_records': 'canViewTrustRecords',
+        'can_view_trust_records_metadata': 'canViewTrustRecordsMetadata',
         'disable_document_upload': 'disableDocumentUpload',
         'disable_document_upload_metadata': 'disableDocumentUploadMetadata',
         'disable_other_actions': 'disableOtherActions',
@@ -315,6 +319,8 @@ class AccountRoleSettings(object):
         self._can_manage_agreement_desk_request_setting_metadata = None
         self._can_send_envelopes_via_sms = None
         self._can_send_envelopes_via_sms_metadata = None
+        self._can_view_trust_records = None
+        self._can_view_trust_records_metadata = None
         self._disable_document_upload = None
         self._disable_document_upload_metadata = None
         self._disable_other_actions = None
@@ -419,6 +425,8 @@ class AccountRoleSettings(object):
         setattr(self, "_{}".format('can_manage_agreement_desk_request_setting_metadata'), kwargs.get('can_manage_agreement_desk_request_setting_metadata', None))
         setattr(self, "_{}".format('can_send_envelopes_via_sms'), kwargs.get('can_send_envelopes_via_sms', None))
         setattr(self, "_{}".format('can_send_envelopes_via_sms_metadata'), kwargs.get('can_send_envelopes_via_sms_metadata', None))
+        setattr(self, "_{}".format('can_view_trust_records'), kwargs.get('can_view_trust_records', None))
+        setattr(self, "_{}".format('can_view_trust_records_metadata'), kwargs.get('can_view_trust_records_metadata', None))
         setattr(self, "_{}".format('disable_document_upload'), kwargs.get('disable_document_upload', None))
         setattr(self, "_{}".format('disable_document_upload_metadata'), kwargs.get('disable_document_upload_metadata', None))
         setattr(self, "_{}".format('disable_other_actions'), kwargs.get('disable_other_actions', None))
@@ -1995,6 +2003,52 @@ class AccountRoleSettings(object):
         """
 
         self._can_send_envelopes_via_sms_metadata = can_send_envelopes_via_sms_metadata
+
+    @property
+    def can_view_trust_records(self):
+        """Gets the can_view_trust_records of this AccountRoleSettings.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The can_view_trust_records of this AccountRoleSettings.  # noqa: E501
+        :rtype: str
+        """
+        return self._can_view_trust_records
+
+    @can_view_trust_records.setter
+    def can_view_trust_records(self, can_view_trust_records):
+        """Sets the can_view_trust_records of this AccountRoleSettings.
+
+          # noqa: E501
+
+        :param can_view_trust_records: The can_view_trust_records of this AccountRoleSettings.  # noqa: E501
+        :type: str
+        """
+
+        self._can_view_trust_records = can_view_trust_records
+
+    @property
+    def can_view_trust_records_metadata(self):
+        """Gets the can_view_trust_records_metadata of this AccountRoleSettings.  # noqa: E501
+
+          # noqa: E501
+
+        :return: The can_view_trust_records_metadata of this AccountRoleSettings.  # noqa: E501
+        :rtype: SettingsMetadata
+        """
+        return self._can_view_trust_records_metadata
+
+    @can_view_trust_records_metadata.setter
+    def can_view_trust_records_metadata(self, can_view_trust_records_metadata):
+        """Sets the can_view_trust_records_metadata of this AccountRoleSettings.
+
+          # noqa: E501
+
+        :param can_view_trust_records_metadata: The can_view_trust_records_metadata of this AccountRoleSettings.  # noqa: E501
+        :type: SettingsMetadata
+        """
+
+        self._can_view_trust_records_metadata = can_view_trust_records_metadata
 
     @property
     def disable_document_upload(self):
