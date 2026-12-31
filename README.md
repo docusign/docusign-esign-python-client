@@ -14,6 +14,7 @@ The Docusign SDK makes integrating Docusign into your apps and websites a seamle
 	* [Path setup](#pathSetup)
 	* [Install via PIP](#pip)
 - [Dependencies](#dependencies)
+- [Testing](#testing)
 - [API Reference](#apiReference)
 - [Code Examples](#codeExamples)
 - [OAuth Implementations](#oauthImplementations)
@@ -88,6 +89,31 @@ This client has the following external dependencies:
 *   urllib3 v2.6.0+
 *   PyJWT v2.0.0+
 *   cryptography v2.5+
+
+## Testing
+
+The tests in [test/unit_tests.py](test/unit_tests.py) and
+[test/test_oauth.py](test/test_oauth.py) use the Docusign demo environment.
+They make live API calls; the SDK tests create and send envelopes and update
+brand resources. Use a test account and test data.
+
+Configure these environment variables for the tests you run:
+
+* `PRIVATE_KEY`: the entire RSA private key file, base64 encoded. The tests
+  decode this value into the key bytes used for JWT authentication.
+* `INTEGRATOR_KEY_JWT` and `USER_ID`: the integration key and user ID for JWT
+  authentication. The integration key must have the corresponding public key
+  configured, and the user must grant the required consent.
+* `USER_NAME`: the recipient email address used by the SDK tests.
+* `TEMPLATE_ID`: a demo account template used by the SDK tests. The tests use
+  the role names `Needs to sign` and `Manager`; `Manager` must be a signer.
+  The form-data test also expects at least one named prefill field.
+* `BRAND_ID`: the demo account brand used by the brand resource test.
+* `REDIRECT_URI`: the redirect URI used by the OAuth authorization URI tests.
+
+Keep the private key and credentials out of the repository. The test runner
+configuration is in [tox.ini](tox.ini); the SDK tests also use the files in
+`test/docs`.
 
 <a id="apiReference"></a>
 ## API Reference
